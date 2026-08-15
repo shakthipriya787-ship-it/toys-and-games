@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Stackly — Toys & Games Store</title>
+  <meta name="description" content="Get in touch with Stackly. Visit our store, call us, send a message or check our opening hours — we'd love to hear from you.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="site-page contact-page">
+
+
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470">
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          
+          <a href="login.html" class="nav-auth nav-auth-login">Log In</a>
+           <a href="signup.html" class="nav-auth nav-auth-signup">Sign Up</a>
+          <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Log In</a>
+    <a href="signup.html">Sign Up</a>
+  </div>
+
+  <!-- =========================================================
+       SECTION 1 — PAGE HERO
+  ========================================================= -->
+  <section class="page-hero">
+    <i class="fa-solid fa-paper-plane doodle-toy dt-1"></i>
+    <i class="fa-solid fa-envelope doodle-toy dt-2"></i>
+    <i class="fa-solid fa-puzzle-piece doodle-toy dt-3"></i>
+    <div class="blob blob-grape" style="width:300px;height:300px;top:-90px;right:10%"></div>
+    <div class="blob blob-sun" style="width:220px;height:220px;bottom:-60px;left:8%"></div>
+    <div class="container">
+      <h1 class="reveal">Say Hello! <span style="color:var(--sun)">We'd Love To Chat</span></h1>
+      <p class="reveal" style="--d:.1s">Questions, gift advice or party bookings — the PlayHub team is always happy to help.</p>
+      <div class="breadcrumb reveal" style="--d:.2s">
+        <a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i><span>Contact</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 2 — CONTACT INFO CARDS
+  ========================================================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-address-card"></i> Reach Us</span>
+        <h2>We're Always <span>Nearby</span><i class="underline-doodle"></i></h2>
+        <p>Four quick ways to get in touch — pick whichever makes you smile.</p>
+      </div>
+      <div class="contact-cards">
+        <div class="contact-card reveal" style="--d:.05s">
+          <span class="c-icon ico-coral"><i class="fa-solid fa-location-dot"></i></span>
+          <h3>Visit Us</h3>
+          <p>stackly salem branch<br>Tamil Nadu 636008</p>
+        </div>
+        <div class="contact-card reveal" style="--d:.15s">
+          <span class="c-icon ico-teal"><i class="fa-solid fa-phone"></i></span>
+          <h3>Call Us</h3>
+          <p><a href="tel:+18005550123">9876543210</a><br>Mon–Sat, 9am–9pm</p>
+        </div>
+        <div class="contact-card reveal" style="--d:.25s">
+          <span class="c-icon ico-sun"><i class="fa-solid fa-envelope"></i></span>
+          <h3>Email Us</h3>
+          <p><a href="mailto:hello@stackly.store">hello@stackly.store</a><br>Replies within 24h</p>
+        </div>
+        <div class="contact-card reveal" style="--d:.35s">
+          <span class="c-icon ico-grape"><i class="fa-brands fa-whatsapp"></i></span>
+          <h3>WhatsApp</h3>
+          <p><a href="tel:+18005550123">9876543211</a><br>Instant messages</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 3 — CONTACT FORM + SIDEBAR
+  ========================================================= -->
+  <section class="section section-alt" style="padding-top:0">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-form reveal-left">
+          <h3>Send Us A Message</h3>
+          <p>Fill in the form and we'll get back to you faster than a jack-in-the-box!</p>
+          <div class="form-success" id="formSuccess"><i class="fa-solid fa-circle-check"></i> Thank you! Your message has been sent. We'll reply within 24 hours.</div>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cName">Your Name <span>*</span></label>
+                <input type="text" id="cName" placeholder="e.g. Sarah Johnson">
+                <small class="field-error" id="cNameError"></small>
+              </div>
+              <div class="form-group">
+                <label for="cEmail">Email Address <span>*</span></label>
+                <input type="email" id="cEmail" placeholder="you@example.com">
+                <small class="field-error" id="cEmailError"></small>
+              </div>
+            </div>
+            <div class="form-row">
+              
+              <div class="form-group">
+                <label for="cSubject">Subject</label>
+                <select id="cSubject">
+                  <option>General Question</option>
+                  <option>Product Enquiry</option>
+                  <option>Birthday Party Booking</option>
+                  <option>Gift Wrapping</option>
+                  <option>Returns &amp; Exchange</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cMsg">Your Message <span>*</span></label>
+              <textarea id="cMsg" placeholder="Tell us how we can help..."></textarea>
+              <small class="field-error" id="cMsgError"></small>
+            </div>
+            <button type="submit" class="btn btn-coral"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+        <div class="contact-side reveal-right">
+          <div class="side-box">
+            <h4><i class="fa-solid fa-circle-info"></i> Quick Info</h4>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Free parking right in front</li>
+              <li><i class="fa-solid fa-check"></i> Wheelchair accessible store</li>
+              <li><i class="fa-solid fa-check"></i> Kid-friendly play corner</li>
+              <li><i class="fa-solid fa-check"></i> Free gift wrapping counter</li>
+            </ul>
+          </div>
+          <div class="side-box">
+            <h4><i class="fa-solid fa-share-nodes"></i> Follow The Fun</h4>
+            <p style="color:var(--muted);font-size:.92rem;margin-bottom:14px">Join 80k+ families sharing their #PlayHubFun moments.</p>
+            <div class="social-row">
+              <a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="404.html" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="404.html" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+              <a href="404.html" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+          <div class="side-box" style="background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#cbd5f0">
+            <h4 style="color:#fff"><i class="fa-solid fa-headset"></i> Need Help Fast?</h4>
+            <p style="font-size:.93rem">Our support heroes are online Mon–Sat from 9:00 to 21:00. Average response time: <strong style="color:var(--sun)">14 minutes</strong>.</p>
+            <a href="404.html" class="btn btn-sun" style="margin-top:14px"><i class="fa-solid fa-phone"></i> Call Support</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 4 — MAP
+  ========================================================= -->
+  <section class="section map-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-map-location-dot"></i> Find Us</span>
+        <h2>Drop By For A <span>Play Date</span><i class="underline-doodle"></i></h2>
+      </div>
+      <div class="map-frame reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3907.1616097152896!2d78.1739798!3d11.682956599999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babefef7fd970bb%3A0xe11aef1a71994f9!2sStackly!5e0!3m2!1sen!2sin!4v1786692343394!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Map to Stackly store"></iframe>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 5 — FAQ
+  ========================================================= -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-circle-question"></i> Quick Answers</span>
+        <h2>Before You <span>Ask Us</span><i class="underline-doodle"></i></h2>
+        <p>Some of the questions we hear most often at the checkout counter.</p>
+      </div>
+      <div class="faq-wrap reveal">
+        <div class="faq-item open">
+          <div class="faq-q">What are your opening hours? <span class="f-icon"><i class="fa-solid fa-plus"></i></span></div>
+          <div class="faq-a"><p>We're open Monday to Saturday from 9:00 AM to 9:00 PM, and Sundays from 10:00 AM to 6:00 PM. Our online store is open 24/7, always.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Do you offer gift wrapping at the store? <span class="f-icon"><i class="fa-solid fa-plus"></i></span></div>
+          <div class="faq-a"><p>Yes! Our free gift-wrapping counter is right by the checkout. Choose from themed papers, add a ribbon and a handwritten card — all on the house.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Can I bring my kids to the store? <span class="f-icon"><i class="fa-solid fa-plus"></i></span></div>
+          <div class="faq-a"><p>Please do — that's the best part! Kids can enjoy our free play area, ball pit and demo tables while you browse. We also have a parents' coffee corner.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">How long does delivery take? <span class="f-icon"><i class="fa-solid fa-plus"></i></span></div>
+          <div class="faq-a"><p>Standard delivery arrives in 1–3 business days. Express delivery is same-day for orders placed before 2 PM within the city.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Do you accept returns? <span class="f-icon"><i class="fa-solid fa-plus"></i></span></div>
+          <div class="faq-a"><p>Absolutely — you get 30 days to return or exchange any item in its original condition. Bring your receipt or order confirmation to any counter.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 6 — OPENING HOURS
+  ========================================================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker"><i class="fa-regular fa-clock"></i> Opening Hours</span>
+        <h2>Come When <span>Convenient</span><i class="underline-doodle"></i></h2>
+      </div>
+      <div class="contact-wrap hours-wrap">
+        <div class="side-box hours-box reveal-left">
+          <h4><i class="fa-solid fa-calendar-week"></i> Store Hours</h4>
+          <ul>
+            <li><span>Monday – Friday</span><span>9:00 AM – 9:00 PM</span></li>
+            <li><span>Saturday</span><span class="today">9:00 AM – 9:00 PM</span></li>
+            <li><span>Sunday</span><span>10:00 AM – 6:00 PM</span></li>
+            <li><span>Public Holidays</span><span>10:00 AM – 5:00 PM</span></li>
+          </ul>
+          <p style="color:var(--muted);font-size:.9rem;margin-top:16px"><i class="fa-solid fa-triangle-exclamation" style="color:var(--sun)"></i> Holiday hours may change — check our socials for updates.</p>
+        </div>
+        <div class="contact-side reveal-right">
+          <div class="side-box">
+            <h4><i class="fa-solid fa-truck-fast"></i> Delivery Times</h4>
+            <ul>
+              <li><i class="fa-solid fa-bolt"></i> Same-day (city)</li>
+              <li><i class="fa-solid fa-box"></i> 1–3 business days</li>
+              <li><i class="fa-solid fa-globe"></i> Nationwide 3–5 days</li>
+              <li><i class="fa-solid fa-gift"></i> Gift-ready packaging</li>
+            </ul>
+          </div>
+          <div class="side-box" style="background:var(--cream)">
+            <h4><i class="fa-solid fa-notes-medical"></i> Play Lab Sessions</h4>
+            <p style="color:var(--muted);font-size:.93rem">Free guided play sessions for kids every Saturday at 11 AM. Reserve a spot via the form — spaces are limited!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- =========================================================
+       SECTION 8 — CTA BAND
+  ========================================================= -->
+  <section class="cta-band">
+    <div class="container">
+      <h2 class="reveal">Prefer To Talk In Person? <span>🎪</span></h2>
+      <p class="reveal" style="--d:.1s">Our doors are always open and the coffee is always warm. Come say hi — we saved a spot in the play corner for you.</p>
+      <div class="reveal" style="--d:.2s;display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a href="404.html" class="btn btn-white"><i class="fa-solid fa-house"></i> Back To Home</a>
+        <a href="404.html" class="btn btn-ghost"><i class="fa-solid fa-cubes"></i> Explore Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+   
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo">
+            <img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470">
+          </a>
+          <p>Your neighborhood toy store since 2011. We believe every child deserves a childhood full of wonder, imagination and endless fun.</p>
+          <div class="footer-social">
+            <a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="404.html" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="404.html" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-chevron-right"></i> Blog</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Top Categories</h4>
+          <ul class="footer-links">
+            <li><a href="404.html"><i class="fa-solid fa-chevron-right"></i> Educational Toys</a></li>
+            <li><a href="404.html"><i class="fa-solid fa-chevron-right"></i> Board Games</a></li>
+            <li><a href="404.html"><i class="fa-solid fa-chevron-right"></i> Plush &amp; Dolls</a></li>
+            <li><a href="404.html"><i class="fa-solid fa-chevron-right"></i> Remote Control</a></li>
+            <li><a href="404.html"><i class="fa-solid fa-chevron-right"></i> Puzzles</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get In Touch</h4>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-location-dot"></i> MMR Complex, Periyakollappatty, Chinna Thirupathi, Salem, Tamil Nadu 636008</li>
+            <li><i class="fa-solid fa-phone"></i> 9876543210</li>
+            <li><i class="fa-solid fa-envelope"></i> hello@Stackly.store</li>
+            <li><i class="fa-regular fa-clock"></i> Mon–Sat: 9:00 – 21:00, Sun: 10:00 – 18:00</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span class="year-now">2026</span> Stackly Toys &amp; Games. Crafted with <i class="fa-solid fa-heart" style="color:var(--coral)"></i> for kids everywhere.</p>
+       
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

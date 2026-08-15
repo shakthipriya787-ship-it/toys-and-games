@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings | Stackly — Toys &amp; Games Store</title>
+  <meta name="description" content="Manage your Stackly profile, password and notification preferences.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-body">
+
+  <!-- =========================================================
+       SETTINGS
+  ========================================================= -->
+  <section class="dash-shell container">
+    <div class="dash-mobile-header">
+      <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470"></a>
+      <button class="hamburger dash-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <aside class="dash-sidebar">
+      <a href="index.html" class="logo dash-logo" aria-label="Stackly home">
+        <img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470">
+      </a>
+      <div class="side-profile">
+        <div class="side-avatar avatar-ic"><i class="fa-solid fa-user"></i></div>
+        <h4 id="sideName">Sarah Johnson</h4>
+        <p id="sideEmail">sarah.j@playhub.store</p>
+        <span class="role-chip"><i class="fa-solid fa-user"></i> Member</span>
+      </div>
+      <nav class="dash-nav">
+        <a href="user-dashboard.html"><i class="fa-solid fa-gauge-high"></i> Dashboard</a>
+        <a href="my-orders.html"><i class="fa-solid fa-box"></i> My Orders</a>
+        <a href="wishlist.html"><i class="fa-solid fa-heart"></i> Wishlist</a>
+        <a href="rewards.html"><i class="fa-solid fa-gift"></i> Rewards</a>
+        <a href="addresses.html"><i class="fa-solid fa-location-dot"></i> Addresses</a>
+        <a href="settings.html" class="active"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <a href="login.html" class="side-logout"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </aside>
+
+    <main class="dash-main">
+      <div class="page-head">
+        <div>
+          <h2><i class="fa-solid fa-gear"></i> Account Settings</h2>
+          <p>Update your personal details and preferences.</p>
+        </div>
+      </div>
+
+      <div class="settings-grid">
+        <div>
+          <div class="panel" style="margin-bottom:26px">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-user-pen"></i> Profile Information</h3>
+            </div>
+            <form id="profileForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="setFirstName">First Name <span>*</span></label>
+                  <input type="text" id="setFirstName" value="Sarah">
+                </div>
+                <div class="form-group">
+                  <label for="setLastName">Last Name <span>*</span></label>
+                  <input type="text" id="setLastName" value="Johnson">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="setEmail">Email Address <span>*</span></label>
+                  <input type="email" id="setEmail" value="sarah.j@playhub.store">
+                </div>
+                <div class="form-group">
+                  <label for="setPhone">Phone Number</label>
+                  <input type="tel" id="setPhone" value="+1 (800) 555-0123">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="setDob">Date of Birth</label>
+                  <input type="date" id="setDob" value="2016-05-12">
+                </div>
+                <div class="form-group">
+                  <label for="setGender">Gender</label>
+                  <select id="setGender">
+                    <option value="female" selected>Female</option>
+                    <option value="male">Male</option>
+                    <option value="other">Other</option>
+                    <option value="prefer-not">Prefer not to say</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-actions">
+                <a href="404.html" class="btn btn-coral"><i class="fa-solid fa-floppy-disk"></i> Save Changes</a>
+              </div>
+            </form>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-key"></i> Change Password</h3>
+            </div>
+            <form id="passForm" novalidate>
+              <div class="form-group">
+                <label for="passCurrent">Current Password <span>*</span></label>
+                <input type="password" id="passCurrent" placeholder="Enter current password">
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="passNew">New Password <span>*</span></label>
+                  <input type="password" id="passNew" placeholder="Min. 8 characters">
+                </div>
+                <div class="form-group">
+                  <label for="passConfirm">Confirm New Password <span>*</span></label>
+                  <input type="password" id="passConfirm" placeholder="Repeat new password">
+                </div>
+              </div>
+              <div class="form-actions">
+                <a href="404.html" class="btn btn-coral"><i class="fa-solid fa-lock"></i> Update Password</a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div>
+          <div class="panel" style="margin-bottom:26px">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-bell"></i> Notifications</h3>
+            </div>
+            <div class="toggle-row">
+              <div class="t-info">
+                <h5>Order Updates</h5>
+                <p>Shipping and delivery alerts</p>
+              </div>
+              <a href="404.html" class="toggle checked" aria-label="Order Updates"><span class="slider"></span></a>
+            </div>
+            <div class="toggle-row">
+              <div class="t-info">
+                <h5>Deals &amp; Offers</h5>
+                <p>Exclusive member discounts</p>
+              </div>
+              <a href="404.html" class="toggle checked" aria-label="Deals &amp; Offers"><span class="slider"></span></a>
+            </div>
+            <div class="toggle-row">
+              <div class="t-info">
+                <h5>Newsletter</h5>
+                <p>Fresh toy ideas every week</p>
+              </div>
+              <a href="404.html" class="toggle" aria-label="Newsletter"><span class="slider"></span></a>
+            </div>
+            <div class="toggle-row">
+              <div class="t-info">
+                <h5>Birthday Surprises</h5>
+                <p>Bonus points on your special day</p>
+              </div>
+              <a href="404.html" class="toggle checked" aria-label="Birthday Surprises"><span class="slider"></span></a>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-globe"></i> Preferences</h3>
+            </div>
+            <div class="form-group">
+              <label for="setLanguage">Language</label>
+              <select id="setLanguage">
+                <option value="en" selected>English</option>
+                <option value="es">Español</option>
+                <option value="fr">Français</option>
+                <option value="de">Deutsch</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="setCurrency">Currency</label>
+              <select id="setCurrency">
+                <option value="usd" selected>USD ($)</option>
+                <option value="eur">EUR (€)</option>
+                <option value="gbp">GBP (£)</option>
+                <option value="inr">INR (₹)</option>
+              </select>
+            </div>
+            <div class="form-actions">
+              <a href="404.html" class="btn btn-coral"><i class="fa-solid fa-floppy-disk"></i> Save Preferences</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-gem"></i> Stackly Perks</h3>
+        </div>
+        <div class="stat-grid" style="margin-bottom:0">
+          <div class="stat-card">
+            <div class="stat-icon coral"><i class="fa-solid fa-truck-fast"></i></div>
+            <div class="stat-meta">
+              <h4>Free Delivery</h4>
+              <p>On all orders over $50</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon teal"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="stat-meta">
+              <h4>Safe Payments</h4>
+              <p>SSL encrypted checkout</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon sun"><i class="fa-solid fa-rotate-left"></i></div>
+            <div class="stat-meta">
+              <h4>30-Day Returns</h4>
+              <p>No-questions-asked returns</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-clock"></i> Store Hours &amp; Location</h3>
+        </div>
+        <div class="info-grid">
+          <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><h5>Our Store</h5><p>128 Play Lane, Toyville City</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-phone"></i><div><h5>Call Us</h5><p>+1 (555) 123-4567</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-envelope"></i><div><h5>Email</h5><p>hello@playhub.store</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-clock"></i><div><h5>Open Hours</h5><p>Mon&ndash;Sun &middot; 9:00 AM &ndash; 8:00 PM</p></div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-circle-question"></i> Need Help?</h3>
+        </div>
+        <p style="margin-bottom:14px;color:var(--muted)">Our friendly team is always ready to help with orders, returns and gift ideas.</p>
+        <div class="quick-actions" style="margin-bottom:0">
+          <a href="contact.html" class="qa-card"><i class="fa-solid fa-envelope"></i><h5>Contact Us</h5></a>
+          <a href="services.html" class="qa-card"><i class="fa-solid fa-hand-sparkles"></i><h5>Our Services</h5></a>
+          <a href="about.html" class="qa-card"><i class="fa-solid fa-circle-info"></i><h5>About Us</h5></a>
+          <a href="blog.html" class="qa-card"><i class="fa-solid fa-newspaper"></i><h5>News &amp; Blog</h5></a>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>stackly | Toys & Games Store — Where Fun Comes to Life</title>
+  <meta name="description" content="PlayHub is your one-stop toys and games store. Educational toys, board games, plush toys, puzzles and more for endless imagination and fun.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="site-page">
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="preloader-toys"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="preloader-brand">Stackly</em></div>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+
+ 
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470">
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="login.html" class="nav-auth nav-auth-login">Log In</a>
+          <a href="signup.html" class="nav-auth nav-auth-signup">Sign Up</a>
+          <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Log In</a>
+    <a href="signup.html">Sign Up</a>
+  </div>
+
+  <!-- =========================================================
+       SECTION 1 — HERO SLIDER
+  ========================================================= -->
+  <section class="hero" aria-label="Welcome to PlayHub">
+    <div class="hero-slide active">
+      <div class="hero-bg" style="background-image:url('images/hero-1.webp')"></div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> The Ultimate Toy Destination</span>
+          <h1>Where Every <span>Playtime</span> Becomes an Adventure</h1>
+          <p>Discover hundreds of toys, games and building sets designed to spark imagination, creativity and joy in every child.</p>
+          <div class="hero-btns">
+            <a href="404.html" class="btn btn-coral"><i class="fa-solid fa-bag-shopping"></i> Shop Now</a>
+            <a href="404.html" class="btn btn-ghost" style="border-color:rgba(255,255,255,.55);color:#fff">Explore Store</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide">
+      <div class="hero-bg" style="background-image:url('images/hero-2.webp')"></div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-tag"><i class="fa-solid fa-star"></i> 2,000+ Happy Little Customers</span>
+          <h1>Fun-Filled Games for <span>Kids of All Ages</span></h1>
+          <p>From classic board games to the latest action toys — everything your little ones dream about, all under one roof.</p>
+          <div class="hero-btns">
+            <a href="404.html" class="btn btn-sun"><i class="fa-solid fa-book-open"></i> Read Our Blog</a>
+            <a href="404.html" class="btn btn-ghost" style="border-color:rgba(255,255,255,.55);color:#fff">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide">
+      <div class="hero-bg" style="background-image:url('images/hero-3.webp')"></div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-tag"><i class="fa-solid fa-tags"></i> Mega Summer Sale — Up to 50% Off</span>
+          <h1>Big Toys, <span>Bigger Smiles</span>, Best Prices</h1>
+          <p>Celebrate with us! Grab exciting discounts on puzzles, plushies, remote cars and educational kits while stocks last.</p>
+          <div class="hero-btns">
+            <a href="404.html" class="btn btn-coral"><i class="fa-solid fa-fire"></i> View Deals</a>
+            <a href="404.html" class="btn btn-ghost" style="border-color:rgba(255,255,255,.55);color:#fff">Browse Categories</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-dots"><button class="active" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button></div>
+    <button class="hero-arrows hero-arrow-prev" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="hero-arrows hero-arrow-next" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+    <span class="hero-scroll">Scroll<i class="fa-solid fa-chevron-down"></i></span>
+  </section>
+
+  <!-- =========================================================
+       SECTION 2 — MARQUEE STRIP
+  ========================================================= -->
+  <section class="marquee" aria-label="Store highlights">
+    <div class="marquee-track">
+      <span>🎠 Free Shipping Over $50 <i class="fa-solid fa-star"></i> Safe Non-Toxic Toys <i class="fa-solid fa-star"></i> 30-Day Easy Returns <i class="fa-solid fa-star"></i> Age 0–12+ Collections <i class="fa-solid fa-star"></i> Gift Wrapping Available <i class="fa-solid fa-star"></i> New Arrivals Weekly</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 3 — FEATURES
+  ========================================================= -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-heart"></i> Why PlayHub</span>
+        <h2>Playing Is <span>Serious Business</span><i class="underline-doodle"></i></h2>
+        <p>We make choosing the perfect toy easy, safe and full of delight for the whole family.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal" style="--d:.05s">
+          <div class="feature-icon ico-coral"><i class="fa-solid fa-shield-heart"></i></div>
+          <h3>Safe &amp; Certified</h3>
+          <p>Every toy is tested, age-graded and made from child-safe, non-toxic materials.</p>
+        </div>
+        <div class="feature-card reveal" style="--d:.15s">
+          <div class="feature-icon ico-sun"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Fast Delivery</h3>
+          <p>Free shipping on orders over $50 and same-day dispatch for most products.</p>
+        </div>
+        <div class="feature-card reveal" style="--d:.25s">
+          <div class="feature-icon ico-teal"><i class="fa-solid fa-rotate-left"></i></div>
+          <h3>Easy Returns</h3>
+          <p>Changed your mind? Enjoy our worry-free 30-day return policy on all items.</p>
+        </div>
+        <div class="feature-card reveal" style="--d:.35s">
+          <div class="feature-icon ico-grape"><i class="fa-solid fa-gift"></i></div>
+          <h3>Gift Wrapping</h3>
+          <p>Beautiful wrapping and handwritten cards included free with every gift order.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 4 — CATEGORIES
+  ========================================================= -->
+  <section class="section section-alt" id="categories">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-shapes"></i> Shop by Category</span>
+        <h2>Explore Our <span>Toy Wonderland</span><i class="underline-doodle"></i></h2>
+        <p>Eight magical aisles of fun — find the perfect plaything for every little explorer.</p>
+      </div>
+      <div class="categories-grid">
+        <a href="services.html" class="category-card reveal" style="--d:.05s">
+          <img src="images/cat-educational.webp" alt="Educational building blocks">
+          <span class="category-count">320+ Toys</span>
+          <div class="category-info"><h3>Educational Blocks</h3><p>Learning made fun</p></div>
+        </a>
+        <a href="services.html" class="category-card reveal" style="--d:.1s">
+          <img src="images/cat-puzzle.webp" alt="Puzzles and brain teasers">
+          <span class="category-count">180+ Toys</span>
+          <div class="category-info"><h3>Puzzles &amp; Brain Teasers</h3><p>Think, solve, smile</p></div>
+        </a>
+        <a href="services.html" class="category-card reveal" style="--d:.15s">
+          <img src="images/cat-plush.webp" alt="Dolls and plush toys">
+          <span class="category-count">260+ Toys</span>
+          <div class="category-info"><h3>Dolls &amp; Plush</h3><p>Cuddly best friends</p></div>
+        </a>
+        <a href="services.html" class="category-card reveal" style="--d:.2s">
+          <img src="images/cat-remote.webp" alt="Remote control cars and toys">
+          <span class="category-count">140+ Toys</span>
+          <div class="category-info"><h3>Remote Control</h3><p>Zoom to the fun</p></div>
+        </a>
+        <a href="services.html" class="category-card reveal" style="--d:.25s">
+          <img src="images/cat-outdoor.webp" alt="Outdoor sports and play toys">
+          <span class="category-count">210+ Toys</span>
+          <div class="category-info"><h3>Outdoor &amp; Sports</h3><p>Run, jump, explore</p></div>
+        </a>
+        <a href="services.html" class="category-card reveal" style="--d:.3s">
+          <img src="images/cat-art.webp" alt="Art and craft supplies">
+          <span class="category-count">150+ Toys</span>
+          <div class="category-info"><h3>Art &amp; Craft</h3><p>Create masterpieces</p></div>
+        </a>
+        <a href="services.html" class="category-card reveal" style="--d:.35s">
+          <img src="images/cat-board.webp" alt="Board games collection">
+          <span class="category-count">190+ Toys</span>
+          <div class="category-info"><h3>Board Games</h3><p>Family game nights</p></div>
+        </a>
+        <a href="services.html" class="category-card reveal" style="--d:.4s">
+          <img src="images/cat-video.webp" alt="Video games and accessories">
+          <span class="category-count">230+ Toys</span>
+          <div class="category-info"><h3>Video Games</h3><p>Level up together</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 5 — ABOUT PREVIEW
+  ========================================================= -->
+  <section class="section about-preview" id="about">
+    <div class="container">
+      <div class="grid">
+        <div class="about-visual reveal-left">
+          <img class="main-img" src="images/about-main.webp" alt="Inside our toy store">
+          <img class="float-img" src="images/about-2.webp" alt="Colorful toys on display">
+          <div class="about-badge">
+            <span class="num">15+</span>
+            <span class="lbl">Years of<br>Spreading Joy</span>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <span class="kicker"><i class="fa-solid fa-store"></i> About PlayHub</span>
+          <h2>We Turn <span>Imagination</span> Into Real-Life Fun</h2>
+          <p>Since 2011, PlayHub has been the neighborhood home of happiness. From the first rattle to the latest gaming console, we hand-pick every toy with one question in mind — will it make a child's face light up?</p>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i> Curated by experts</li>
+            <li><i class="fa-solid fa-check"></i> Age-appropriate picks</li>
+            <li><i class="fa-solid fa-check"></i> Family-owned store</li>
+            <li><i class="fa-solid fa-check"></i> Local community love</li>
+          </ul>
+          <div class="about-sign">
+            <img class="avatar" src="./images/avatar-robert.webp" alt="Robert Smith, Founder">
+            <div>
+              <div class="sig">Robert Smith</div>
+              <span class="role">Founder &amp; Chief Fun Officer</span>
+            </div>
+          </div>
+          <br>
+          <a href="404.html" class="btn btn-coral"><i class="fa-solid fa-arrow-right"></i> More About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 6 — FEATURED PRODUCTS
+  ========================================================= -->
+  <section class="section products" id="products">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-fire"></i> This Week's Picks</span>
+        <h2>Featured <span>Fan Favorites</span><i class="underline-doodle"></i></h2>
+        <p>Best-selling toys our little customers can't stop playing with.</p>
+      </div>
+      <div class="grid">
+        <div class="product-card reveal" style="--d:.05s">
+          <div class="product-media">
+            <img src="images/product-1.webp" alt="Rainbow building blocks set">
+            <span class="product-tag">Hot</span>
+            <button class="product-wish" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">Blocks</span>
+            <h3>Rainbow Builder Blocks 120pcs</h3>
+            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>(248)</span></div>
+            <div class="product-foot">
+              <span class="product-price">$34.99 <del>$49.99</del></span>
+              <a href="404.html" class="add-cart" aria-label="Add to cart"><i class="fa-solid fa-cart-plus"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="--d:.1s">
+          <div class="product-media">
+            <img src="images/product-2.webp" alt="Creative mini bricks playset">
+            <span class="product-tag new">New</span>
+            <button class="product-wish" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">Construction</span>
+            <h3>Creative Mini Bricks Playset</h3>
+            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(512)</span></div>
+            <div class="product-foot">
+              <span class="product-price">$29.99</span>
+              <a href="404.html" class="add-cart" aria-label="Add to cart"><i class="fa-solid fa-cart-plus"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="--d:.15s">
+          <div class="product-media">
+            <img src="./images/hero-1.webp" alt="Wooden alphabet train">
+            <span class="product-tag">Hot</span>
+            <button class="product-wish" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">Educational</span>
+            <h3>Wooden Alphabet Learning Train</h3>
+            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(96)</span></div>
+            <div class="product-foot">
+              <span class="product-price">$42.50</span>
+              <a href="404.html" class="add-cart" aria-label="Add to cart"><i class="fa-solid fa-cart-plus"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="--d:.2s">
+          <div class="product-media">
+            <img src="images/product-4.webp" alt="Family strategy board game">
+            <span class="product-tag new">New</span>
+            <button class="product-wish" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">Board Game</span>
+            <h3>Galaxy Race Strategy Game</h3>
+            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(367)</span></div>
+            <div class="product-foot">
+              <span class="product-price">$38.99 <del>$48.99</del></span>
+              <a href="404.html" class="add-cart" aria-label="Add to cart"><i class="fa-solid fa-cart-plus"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="--d:.25s">
+          <div class="product-media">
+            <img src="images/product-5.webp" alt="Cuddly teddy bear plush">
+            <span class="product-tag">Hot</span>
+            <button class="product-wish" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">Plush Toys</span>
+            <h3>Hug-Me-Soft Teddy Bear 50cm</h3>
+            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(740)</span></div>
+            <div class="product-foot">
+              <span class="product-price">$27.99</span>
+              <a href="404.html" class="add-cart" aria-label="Add to cart"><i class="fa-solid fa-cart-plus"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="--d:.3s">
+          <div class="product-media">
+            <img src="./images/home car.webp" alt="Remote control racing car">
+            <span class="product-tag">Sale</span>
+            <button class="product-wish" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">RC Toys</span>
+            <h3>Turbo Blaze RC Racing Car</h3>
+            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(158)</span></div>
+            <div class="product-foot">
+              <span class="product-price">$54.99 <del>$69.99</del></span>
+              <a href="404.html" class="add-cart" aria-label="Add to cart"><i class="fa-solid fa-cart-plus"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="--d:.35s">
+          <div class="product-media">
+            <img src="images/product-7.webp" alt="Gaming controller and headset">
+            <span class="product-tag new">New</span>
+            <button class="product-wish" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">Video Games</span>
+            <h3>Pixel Pro Wireless Controller</h3>
+            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><span>(421)</span></div>
+            <div class="product-foot">
+              <span class="product-price">$49.99</span>
+              <a href="404.html" class="add-cart" aria-label="Add to cart"><i class="fa-solid fa-cart-plus"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="--d:.4s">
+          <div class="product-media">
+            <img src="images/product-8.webp" alt="Puzzle set for kids">
+            <span class="product-tag">Sale</span>
+            <button class="product-wish" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">Puzzles</span>
+            <h3>500-Piece Animal World Puzzle</h3>
+            <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(289)</span></div>
+            <div class="product-foot">
+              <span class="product-price">$19.99 <del>$24.99</del></span>
+              <a href="404.html" class="add-cart" aria-label="Add to cart"><i class="fa-solid fa-cart-plus"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="center-btn reveal">
+        <a href="services.html" class="btn btn-ghost"><i class="fa-solid fa-arrow-right"></i> View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 7 — PROMO BANNER WITH COUNTDOWN
+  ========================================================= -->
+  <section class="promo" id="promo" style="background-image:url('images/promo.webp')">
+    <div class="container">
+      <div class="promo-copy reveal-left">
+        <span class="hero-tag"><i class="fa-solid fa-bolt"></i> Limited Time Only</span>
+        <h2>Mega <span>Summer Blowout</span> Sale!<br>Up to 50% Off Storewide</h2>
+        <p>Don't miss the biggest toy event of the season! Discounts on every category — from cuddly plush friends to high-speed RC racers.</p>
+        <div class="promo-btns">
+          <a href="404.html" class="btn btn-sun"><i class="fa-solid fa-bag-shopping"></i> Shop the Sale</a>
+          <a href="404.html" class="btn btn-white"><i class="fa-solid fa-tags"></i> See Deals</a>
+        </div>
+      </div>
+      <div class="promo-count reveal-right" data-countdown="2026-09-15T23:59:59">
+        <div class="count-box"><div class="num" data-days>00</div><div class="lbl">Days</div></div>
+        <div class="count-box"><div class="num" data-hours>00</div><div class="lbl">Hours</div></div>
+        <div class="count-box"><div class="num" data-mins>00</div><div class="lbl">Minutes</div></div>
+        <div class="count-box"><div class="num" data-secs>00</div><div class="lbl">Seconds</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 8 — GALLERY
+  ========================================================= -->
+  <section class="section section-alt" id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-camera"></i> Life at PlayHub</span>
+        <h2>Moments Full of <span>Laughter</span><i class="underline-doodle"></i></h2>
+        <p>A peek inside our store, our play area and the happy faces of our little adventurers.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item tall reveal-zoom" data-title="Little builders at work">
+          <img src="images/gallery-1.webp" alt="Kids playing with building blocks">
+          <span class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          <span class="gallery-cap">Little Builders</span>
+        </div>
+        <div class="gallery-item reveal-zoom" data-title="Wall of colorful toys" style="--d:.05s">
+          <img src="images/gallery-2.webp" alt="Colorful toy store display">
+          <span class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          <span class="gallery-cap">Toy Wall</span>
+        </div>
+        <div class="gallery-item reveal-zoom" data-title="Best plush friends" style="--d:.1s">
+          <img src="images/gallery-3.webp" alt="Teddy bears on display">
+          <span class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          <span class="gallery-cap">Plush Friends</span>
+        </div>
+        <div class="gallery-item reveal-zoom" data-title="Learning through play" style="--d:.15s">
+          <img src="images/gallery-4.webp" alt="Children learning with toys">
+          <span class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          <span class="gallery-cap">Learn &amp; Play</span>
+        </div>
+        <div class="gallery-item reveal-zoom" data-title="Our playful play area" style="--d:.2s">
+          <img src="images/gallery-5.webp" alt="Play area inside the store">
+          <span class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          <span class="gallery-cap">Play Corner</span>
+        </div>
+        <div class="gallery-item tall reveal-zoom" data-title="Endless giggles" style="--d:.25s">
+          <img src="images/gallery-6.webp" alt="Happy children having fun">
+          <span class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          <span class="gallery-cap">Endless Giggles</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 9 — TESTIMONIALS
+  ========================================================= -->
+  <section class="section testimonials" id="testimonials">
+    <div class="blob blob-coral" style="width:320px;height:320px;top:60px;left:-120px"></div>
+    <div class="blob blob-sun" style="width:260px;height:260px;bottom:40px;right:-100px"></div>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-comment-dots"></i> Happy Families</span>
+        <h2>Parents &amp; Kids <span>Love Us</span><i class="underline-doodle"></i></h2>
+        <p>Thousands of five-star reviews from the best judges in the world — our customers.</p>
+      </div>
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-track">
+          <div class="testimonial-slide active">
+            <div class="testimonial-card">
+              <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>"PlayHub is our family's happy place! The staff know every child by name, and the educational toys I buy here actually make my daughter smarter. A truly magical store."</p>
+              <div class="testimonial-person">
+                <img src="./images/avatar-5.webp" alt="Sophia Miller">
+                <div><h4>Sophia Miller</h4><span>Mom of two · Toy City</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>"Best board game selection in the city! We hosted a family game night with a Galaxy Race game from PlayHub and it was a huge hit. Delivery was lightning fast too."</p>
+              <div class="testimonial-person">
+                <img src="./images/team-james-okafor.webp" alt="James Okafor">
+                <div><h4>James Okafor</h4><span>Board game collector</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+              <p>"I ordered a gift for my nephew with their free wrapping and a handwritten card. He opened it and didn't stop smiling all day. Thank you, PlayHub team!"</p>
+              <div class="testimonial-person">
+                <img src="./images/team-elena-petrov.webp" alt="elena Petrov">
+                <div><h4>elena Petrov</h4><span>Aunt to many · Gift lover</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-nav">
+          <button class="t-prev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="t-next" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+   
+        
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo">
+            <img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470">
+          </a>
+          <p>Your neighborhood toy store since 2011. We believe every child deserves a childhood full of wonder, imagination and endless fun.</p>
+          <div class="footer-social">
+            <a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="404.html" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="404.html" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-chevron-right"></i> Blog</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Top Categories</h4>
+          <ul class="footer-links">
+            <li><a href="404.html"><i class="fa-solid fa-chevron-right"></i> Educational Toys</a></li>
+            <li><a href="404.html"><i class="fa-solid fa-chevron-right"></i> Board Games</a></li>
+            <li><a href="404.html"><i class="fa-solid fa-chevron-right"></i> Plush &amp; Dolls</a></li>
+            <li><a href="404.html"><i class="fa-solid fa-chevron-right"></i> Remote Control</a></li>
+            <li><a href="404.html"><i class="fa-solid fa-chevron-right"></i> Puzzles</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get In Touch</h4>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-location-dot"></i>MMR Complex, Periyakollappatty, Chinna Thirupathi, Salem, Tamil Nadu 636008</li>
+            <li><i class="fa-solid fa-phone"></i> 9876543210</li>
+            <li><i class="fa-solid fa-envelope"></i> hello@Stackly.store</li>
+            <li><i class="fa-regular fa-clock"></i> Mon–Sat: 9:00 – 21:00, Sun: 10:00 – 18:00</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span class="year-now">2026</span> Stackly Toys &amp; Games. Crafted with <i class="fa-solid fa-heart" style="color:var(--coral)"></i> for kids everywhere.</p>
+       
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox">
+    <button class="lightbox-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <img src="" alt="Gallery preview">
+    <span class="lightbox-cap"></span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

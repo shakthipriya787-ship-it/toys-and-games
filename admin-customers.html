@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customers | Stackly Admin</title>
+  <meta name="description" content="View and manage all Stackly store customers.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-body">
+
+  <!-- =========================================================
+       ADMIN — CUSTOMERS
+  ========================================================= -->
+  <section class="dash-shell container">
+    <div class="dash-mobile-header">
+      <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470"></a>
+      <button class="hamburger dash-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <aside class="dash-sidebar">
+      <a href="index.html" class="logo dash-logo" aria-label="Stackly home">
+        <img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470">
+      </a>
+      <div class="side-profile">
+        <div class="side-avatar avatar-ic" style="background:linear-gradient(135deg,var(--grape),#a78bfa)"><i class="fa-solid fa-shield-halved"></i></div>
+        <h4 id="sideName">Marcus Reed</h4>
+        <p id="sideEmail">marcus@playhub.store</p>
+        <span class="role-chip"><i class="fa-solid fa-shield-halved"></i> Admin</span>
+      </div>
+      <nav class="dash-nav">
+        <a href="admin-dashboard.html"><i class="fa-solid fa-gauge-high"></i> Overview</a>
+        <a href="admin-products.html"><i class="fa-solid fa-cube"></i> Products</a>
+        <a href="admin-orders.html"><i class="fa-solid fa-box"></i> Orders</a>
+        <a href="admin-customers.html" class="active"><i class="fa-solid fa-users"></i> Customers</a>
+        <a href="admin-reports.html"><i class="fa-solid fa-chart-line"></i> Reports</a>
+        <a href="admin-settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <a href="login.html" class="side-logout"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </aside>
+
+    <main class="dash-main">
+      <div class="page-head">
+        <div>
+          <h2><i class="fa-solid fa-users"></i> Customers</h2>
+          <p>Manage your community of families and toy lovers.</p>
+        </div>
+        <a href="#" class="btn btn-coral"><i class="fa-solid fa-user-plus"></i> Add Customer</a>
+      </div>
+
+      <div class="order-sum">
+        <a href="#"><span>2,150</span><small>Total Customers</small></a>
+        <a href="#"><span>1,886</span><small>Active</small></a>
+        <a href="#"><span>264</span><small>New This Month</small></a>
+        <a href="#"><span>340</span><small>VIP / Gold</small></a>
+        <a href="#"><span>98</span><small>Suspended</small></a>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search by name or email...">
+        </div>
+        <select>
+          <option value="">All Status</option>
+          <option>Active</option>
+          <option>New</option>
+          <option>Suspended</option>
+        </select>
+        <select>
+          <option value="">Member Tier</option>
+          <option>Bronze</option>
+          <option>Silver</option>
+          <option>Gold</option>
+          <option>Platinum</option>
+        </select>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-id-card"></i> Customer List</h3>
+          <span style="font-size:.85rem;color:var(--muted)">Showing 1–8 of 2,150</span>
+        </div>
+        <div class="table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Customer</th>
+                <th>Joined</th>
+                <th>Orders</th>
+                <th>Spent</th>
+                <th>Tier</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="p-name">
+                    <div class="thumb-icon avatar-ic ic-navy">SJ</div>
+                    <div><h5>Sarah Johnson</h5><small>sarah.j@playhub.store</small></div>
+                  </div>
+                </td>
+                <td>Mar 12, 2025</td>
+                <td>12</td>
+                <td class="t-order">$412.60</td>
+                <td><span class="badge shipped">Gold</span></td>
+                <td><span class="badge active">Active</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="p-name">
+                    <div class="thumb-icon avatar-ic ic-teal">DK</div>
+                    <div><h5>David Kim</h5><small>david.k@playhub.store</small></div>
+                  </div>
+                </td>
+                <td>Jun 03, 2025</td>
+                <td>9</td>
+                <td class="t-order">$308.20</td>
+                <td><span class="badge shipped">Silver</span></td>
+                <td><span class="badge active">Active</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="p-name">
+                    <div class="thumb-icon avatar-ic ic-sun">EW</div>
+                    <div><h5>Emily Watson</h5><small>emily.w@playhub.store</small></div>
+                  </div>
+                </td>
+                <td>Aug 02, 2026</td>
+                <td>2</td>
+                <td class="t-order">$56.49</td>
+                <td><span class="badge pending">Bronze</span></td>
+                <td><span class="badge pending">New</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="p-name">
+                    <div class="thumb-icon avatar-ic ic-grape">NP</div>
+                    <div><h5>Noah Patel</h5><small>noah.p@playhub.store</small></div>
+                  </div>
+                </td>
+                <td>Jan 19, 2025</td>
+                <td>21</td>
+                <td class="t-order">$1,104.90</td>
+                <td><span class="badge shipped">Gold</span></td>
+                <td><span class="badge active">Active</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="p-name">
+                    <div class="thumb-icon avatar-ic ic-coral">OM</div>
+                    <div><h5>Olivia Martin</h5><small>olivia.m@playhub.store</small></div>
+                  </div>
+                </td>
+                <td>Nov 11, 2024</td>
+                <td>34</td>
+                <td class="t-order">$2,305.75</td>
+                <td><span class="badge active">Platinum</span></td>
+                <td><span class="badge active">Active</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="p-name">
+                    <div class="thumb-icon avatar-ic ic-sun">LB</div>
+                    <div><h5>Liam Brown</h5><small>liam.b@playhub.store</small></div>
+                  </div>
+                </td>
+                <td>Feb 27, 2025</td>
+                <td>7</td>
+                <td class="t-order">$233.00</td>
+                <td><span class="badge pending">Bronze</span></td>
+                <td><span class="badge cancelled">Suspended</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="p-name">
+                    <div class="thumb-icon avatar-ic ic-teal">MG</div>
+                    <div><h5>Mia Garcia</h5><small>mia.g@playhub.store</small></div>
+                  </div>
+                </td>
+                <td>Jul 15, 2026</td>
+                <td>4</td>
+                <td class="t-order">$102.30</td>
+                <td><span class="badge pending">Bronze</span></td>
+                <td><span class="badge pending">New</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="p-name">
+                    <div class="thumb-icon avatar-ic ic-navy">HS</div>
+                    <div><h5>Hannah Smith</h5><small>hannah.s@playhub.store</small></div>
+                  </div>
+                </td>
+                <td>Sep 08, 2024</td>
+                <td>18</td>
+                <td class="t-order">$987.10</td>
+                <td><span class="badge shipped">Silver</span></td>
+                <td><span class="badge active">Active</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-gem"></i> Stackly Perks</h3>
+        </div>
+        <div class="stat-grid" style="margin-bottom:0">
+          <div class="stat-card">
+            <div class="stat-icon coral"><i class="fa-solid fa-truck-fast"></i></div>
+            <div class="stat-meta">
+              <h4>Free Delivery</h4>
+              <p>On all orders over $50</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon teal"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="stat-meta">
+              <h4>Safe Payments</h4>
+              <p>SSL encrypted checkout</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon sun"><i class="fa-solid fa-rotate-left"></i></div>
+            <div class="stat-meta">
+              <h4>30-Day Returns</h4>
+              <p>No-questions-asked returns</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-clock"></i> Store Hours &amp; Location</h3>
+        </div>
+        <div class="info-grid">
+          <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><h5>Our Store</h5><p>128 Play Lane, Toyville City</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-phone"></i><div><h5>Call Us</h5><p>+1 (555) 123-4567</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-envelope"></i><div><h5>Email</h5><p>hello@playhub.store</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-clock"></i><div><h5>Open Hours</h5><p>Mon&ndash;Sun &middot; 9:00 AM &ndash; 8:00 PM</p></div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-circle-question"></i> Need Help?</h3>
+        </div>
+        <p style="margin-bottom:14px;color:var(--muted)">Our friendly team is always ready to help with orders, returns and gift ideas.</p>
+        <div class="quick-actions" style="margin-bottom:0">
+          <a href="contact.html" class="qa-card"><i class="fa-solid fa-envelope"></i><h5>Contact Us</h5></a>
+          <a href="services.html" class="qa-card"><i class="fa-solid fa-hand-sparkles"></i><h5>Our Services</h5></a>
+          <a href="about.html" class="qa-card"><i class="fa-solid fa-circle-info"></i><h5>About Us</h5></a>
+          <a href="blog.html" class="qa-card"><i class="fa-solid fa-newspaper"></i><h5>News &amp; Blog</h5></a>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

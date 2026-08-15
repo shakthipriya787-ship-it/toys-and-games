@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders | Stackly Admin</title>
+  <meta name="description" content="Review, process and ship all Stackly store orders.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-body">
+
+  <!-- =========================================================
+       ADMIN — ORDERS
+  ========================================================= -->
+  <section class="dash-shell container">
+    <div class="dash-mobile-header">
+      <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470"></a>
+      <button class="hamburger dash-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <aside class="dash-sidebar">
+      <a href="index.html" class="logo dash-logo" aria-label="Stackly home">
+        <img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470">
+      </a>
+      <div class="side-profile">
+        <div class="side-avatar avatar-ic" style="background:linear-gradient(135deg,var(--grape),#a78bfa)"><i class="fa-solid fa-shield-halved"></i></div>
+        <h4 id="sideName">Marcus Reed</h4>
+        <p id="sideEmail">marcus@playhub.store</p>
+        <span class="role-chip"><i class="fa-solid fa-shield-halved"></i> Admin</span>
+      </div>
+      <nav class="dash-nav">
+        <a href="admin-dashboard.html"><i class="fa-solid fa-gauge-high"></i> Overview</a>
+        <a href="admin-products.html"><i class="fa-solid fa-cube"></i> Products</a>
+        <a href="admin-orders.html" class="active"><i class="fa-solid fa-box"></i> Orders</a>
+        <a href="admin-customers.html"><i class="fa-solid fa-users"></i> Customers</a>
+        <a href="admin-reports.html"><i class="fa-solid fa-chart-line"></i> Reports</a>
+        <a href="admin-settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <a href="login.html" class="side-logout"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </aside>
+
+    <main class="dash-main">
+      <div class="page-head">
+        <div>
+          <h2><i class="fa-solid fa-box"></i> Orders</h2>
+          <p>Process, ship and track customer orders.</p>
+        </div>
+        <a href="#" class="btn btn-coral"><i class="fa-solid fa-file-export"></i> Export CSV</a>
+      </div>
+
+      <div class="order-sum">
+        <a href="#"><span>1,284</span><small>All Orders</small></a>
+        <a href="#"><span>112</span><small>Processing</small></a>
+        <a href="#"><span>48</span><small>Shipped</small></a>
+        <a href="#"><span>1,096</span><small>Delivered</small></a>
+        <a href="#"><span>28</span><small>Cancelled</small></a>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search by order ID or customer...">
+        </div>
+        <select>
+          <option value="">All Status</option>
+          <option>Processing</option>
+          <option>Shipped</option>
+          <option>Delivered</option>
+          <option>Cancelled</option>
+        </select>
+        <select>
+          <option value="">Last 30 days</option>
+          <option>Last 7 days</option>
+          <option>Last 90 days</option>
+          <option>This year</option>
+        </select>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-clock-rotate-left"></i> Order Management</h3>
+          <span style="font-size:.85rem;color:var(--muted)">Showing latest first</span>
+        </div>
+        <div class="table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Order</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="t-id">#PH-2318</td>
+                <td>Sarah Johnson</td>
+                <td>Aug 10, 2026</td>
+                <td class="t-order">$49.90</td>
+                <td><span class="badge shipped">Shipped</span></td>
+                <td><a href="#" class="btn-soft"><i class="fa-solid fa-eye"></i> View</a></td>
+              </tr>
+              <tr>
+                <td class="t-id">#PH-2317</td>
+                <td>David Kim</td>
+                <td>Aug 10, 2026</td>
+                <td class="t-order">$112.40</td>
+                <td><span class="badge processing">Processing</span></td>
+                <td><a href="#" class="btn-soft"><i class="fa-solid fa-eye"></i> View</a></td>
+              </tr>
+              <tr>
+                <td class="t-id">#PH-2316</td>
+                <td>Emily Watson</td>
+                <td>Aug 09, 2026</td>
+                <td class="t-order">$27.99</td>
+                <td><span class="badge pending">Pending</span></td>
+                <td><a href="#" class="btn-soft"><i class="fa-solid fa-eye"></i> View</a></td>
+              </tr>
+              <tr>
+                <td class="t-id">#PH-2315</td>
+                <td>Noah Patel</td>
+                <td>Aug 09, 2026</td>
+                <td class="t-order">$78.50</td>
+                <td><span class="badge cancelled">Cancelled</span></td>
+                <td><a href="#" class="btn-soft"><i class="fa-solid fa-eye"></i> View</a></td>
+              </tr>
+              <tr>
+                <td class="t-id">#PH-2314</td>
+                <td>Olivia Martin</td>
+                <td>Aug 08, 2026</td>
+                <td class="t-order">$36.20</td>
+                <td><span class="badge delivered">Delivered</span></td>
+                <td><a href="#" class="btn-soft"><i class="fa-solid fa-eye"></i> View</a></td>
+              </tr>
+              <tr>
+                <td class="t-id">#PH-2313</td>
+                <td>Liam Brown</td>
+                <td>Aug 08, 2026</td>
+                <td class="t-order">$124.00</td>
+                <td><span class="badge processing">Processing</span></td>
+                <td><a href="#" class="btn-soft"><i class="fa-solid fa-eye"></i> View</a></td>
+              </tr>
+              <tr>
+                <td class="t-id">#PH-2312</td>
+                <td>Mia Garcia</td>
+                <td>Aug 07, 2026</td>
+                <td class="t-order">$18.75</td>
+                <td><span class="badge delivered">Delivered</span></td>
+                <td><a href="#" class="btn-soft"><i class="fa-solid fa-eye"></i> View</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-gem"></i> Stackly Perks</h3>
+        </div>
+        <div class="stat-grid" style="margin-bottom:0">
+          <div class="stat-card">
+            <div class="stat-icon coral"><i class="fa-solid fa-truck-fast"></i></div>
+            <div class="stat-meta">
+              <h4>Free Delivery</h4>
+              <p>On all orders over $50</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon teal"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="stat-meta">
+              <h4>Safe Payments</h4>
+              <p>SSL encrypted checkout</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon sun"><i class="fa-solid fa-rotate-left"></i></div>
+            <div class="stat-meta">
+              <h4>30-Day Returns</h4>
+              <p>No-questions-asked returns</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-clock"></i> Store Hours &amp; Location</h3>
+        </div>
+        <div class="info-grid">
+          <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><h5>Our Store</h5><p>128 Play Lane, Toyville City</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-phone"></i><div><h5>Call Us</h5><p>+1 (555) 123-4567</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-envelope"></i><div><h5>Email</h5><p>hello@playhub.store</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-clock"></i><div><h5>Open Hours</h5><p>Mon&ndash;Sun &middot; 9:00 AM &ndash; 8:00 PM</p></div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-circle-question"></i> Need Help?</h3>
+        </div>
+        <p style="margin-bottom:14px;color:var(--muted)">Our friendly team is always ready to help with orders, returns and gift ideas.</p>
+        <div class="quick-actions" style="margin-bottom:0">
+          <a href="contact.html" class="qa-card"><i class="fa-solid fa-envelope"></i><h5>Contact Us</h5></a>
+          <a href="services.html" class="qa-card"><i class="fa-solid fa-hand-sparkles"></i><h5>Our Services</h5></a>
+          <a href="about.html" class="qa-card"><i class="fa-solid fa-circle-info"></i><h5>About Us</h5></a>
+          <a href="blog.html" class="qa-card"><i class="fa-solid fa-newspaper"></i><h5>News &amp; Blog</h5></a>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

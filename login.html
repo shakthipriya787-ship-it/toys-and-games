@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In | PlayHub — Toys & Games Store</title>
+  <meta name="description" content="Log in to your PlayHub account to track orders, save wishlists and access member-only discounts.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+  <!-- =========================================================
+       LOGIN SECTION
+  ========================================================= -->
+  <section class="auth-section">
+    <div class="blob blob-teal" style="width:320px;height:320px;top:60px;left:-130px"></div>
+    <div class="blob blob-grape" style="width:260px;height:260px;bottom:40px;right:-110px"></div>
+    <div class="container">
+      <a href="index.html" class="auth-back"><i class="fa-solid fa-house"></i> Back to Home</a>
+      <div class="auth-card">
+        <div class="auth-visual" style="background-image:url('images/about-2.webp')">
+          <i class="fa-solid fa-gamepad auth-floats af-1"></i>
+          <i class="fa-solid fa-balloon auth-floats af-2"></i>
+          <i class="fa-solid fa-puzzle-piece auth-floats af-3"></i>
+          <div class="av-content">
+            <span class="av-badge"><i class="fa-solid fa-arrow-right-to-bracket"></i> Welcome Back</span>
+            <h2>Good To See You<br>Again, Explorer!</h2>
+            <p>Log in to track your orders, save wishlists and grab member-only discounts before anyone else.</p>
+            <div class="av-quote">"Every login is another step into the world of play!"</div>
+           
+          </div>
+        </div>
+        <div class="auth-form">
+          <div class="af-head">
+            <h2>Log In To <span>Stackly</span></h2>
+            <p>Access your account and keep the fun going.</p>
+          </div>
+          <div class="auth-success" id="authSuccess"><i class="fa-solid fa-circle-check"></i> Welcome back! Redirecting you to your dashboard...</div>
+          <div class="auth-success" id="authFail" style="background:rgba(255,90,95,.12);color:var(--coral-dark)"></div>
+          <form id="authForm" novalidate>
+            
+            <div class="form-group">
+              <label for="authEmail">Email Address <span>*</span></label>
+              <input type="email" id="authEmail" placeholder="you@example.com">
+              <small class="field-error" id="authEmailError"></small>
+            </div>
+             <div class="form-group">
+              <label for="authPassword">Password <span>*</span></label>
+              <div class="password-wrap">
+                <input type="password" id="authPassword" placeholder="Enter your password">
+                <button type="button" class="pw-toggle" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>
+              </div>
+              <small class="field-error" id="authPasswordError"></small>
+            </div>
+            <div class="form-group">
+              <label for="authRole">Select Role <span>*</span></label>
+              <select id="authRole">
+                <option value="" disabled selected>Choose a role </option>
+                <option value="user">User</option>
+                <option value="admin">Admin</option>
+              </select>
+              <small class="field-error" id="authRoleError"></small>
+            </div>
+           
+            <div class="auth-options">
+              <label class="check-row">
+                <input type="checkbox" id="authRemember">
+                <span>Remember me</span>
+              </label>
+              <a href="404.html" class="forgot-link">Forgot password?</a>
+            </div>
+            <button type="submit" class="btn btn-coral auth-submit"><i class="fa-solid fa-arrow-right-to-bracket"></i> Log In</button>
+          </form>
+          
+          <p class="auth-switch">New to Stackly? <a href="signup.html">Sign Up</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

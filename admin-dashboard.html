@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Stackly — Toys &amp; Games Store</title>
+  <meta name="description" content="Stackly admin panel — overview, products, orders, customers and reports.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-body">
+
+  <!-- =========================================================
+       ADMIN DASHBOARD
+  ========================================================= -->
+  <section class="dash-shell container">
+    <div class="dash-mobile-header">
+      <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470"></a>
+      <button class="hamburger dash-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <aside class="dash-sidebar">
+      <a href="index.html" class="logo dash-logo" aria-label="Stackly home">
+        <img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470">
+      </a>
+      <div class="side-profile">
+        <div class="side-avatar avatar-ic" style="background:linear-gradient(135deg,var(--grape),#a78bfa)"><i class="fa-solid fa-shield-halved"></i></div>
+        <h4 id="sideName">Marcus Reed</h4>
+        <p id="sideEmail">marcus@playhub.store</p>
+        <span class="role-chip"><i class="fa-solid fa-shield-halved"></i> Admin</span>
+      </div>
+      <nav class="dash-nav">
+        <a href="admin-dashboard.html" class="active"><i class="fa-solid fa-gauge-high"></i> Overview</a>
+        <a href="admin-products.html"><i class="fa-solid fa-cube"></i> Products</a>
+        <a href="admin-orders.html"><i class="fa-solid fa-box"></i> Orders</a>
+        <a href="admin-customers.html"><i class="fa-solid fa-users"></i> Customers</a>
+        <a href="admin-reports.html"><i class="fa-solid fa-chart-line"></i> Reports</a>
+        <a href="admin-settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <a href="login.html" class="side-logout"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </aside>
+
+    <main class="dash-main">
+      <div class="dash-welcome">
+        <div>
+          <h2>Good day, <span>Marcus!</span> 📊</h2>
+          <p>Here's what's happening at PlayHub today. 6 new orders since yesterday.</p>
+        </div>
+        <a href="admin-products.html" class="btn btn-coral"><i class="fa-solid fa-plus"></i> Add Product</a>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-icon coral"><i class="fa-solid fa-dollar-sign"></i></div>
+          <div class="stat-meta">
+            <h4>$48,230</h4>
+            <p>Total Revenue</p>
+            <span class="delta">▲ 12.4% vs last month</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon grape"><i class="fa-solid fa-box"></i></div>
+          <div class="stat-meta">
+            <h4>1,284</h4>
+            <p>Total Orders</p>
+            <span class="delta">▲ 8.1% vs last month</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon teal"><i class="fa-solid fa-cube"></i></div>
+          <div class="stat-meta">
+            <h4>320</h4>
+            <p>Products</p>
+            <span class="delta">24 new this month</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon sun"><i class="fa-solid fa-users"></i></div>
+          <div class="stat-meta">
+            <h4>2,150</h4>
+            <p>Customers</p>
+            <span class="delta down">▼ 3.2% vs last month</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-chart-column"></i> Sales This Week</h3>
+          <a href="admin-reports.html">Full report <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="bar-chart">
+          <div class="bar-col"><span class="bar-val">$4.2k</span><div class="bar" style="height:42%"></div><span class="bar-day">Mon</span></div>
+          <div class="bar-col"><span class="bar-val">$5.6k</span><div class="bar" style="height:56%"></div><span class="bar-day">Tue</span></div>
+          <div class="bar-col"><span class="bar-val">$4.9k</span><div class="bar" style="height:49%"></div><span class="bar-day">Wed</span></div>
+          <div class="bar-col"><span class="bar-val">$7.1k</span><div class="bar" style="height:71%"></div><span class="bar-day">Thu</span></div>
+          <div class="bar-col"><span class="bar-val">$6.3k</span><div class="bar" style="height:63%"></div><span class="bar-day">Fri</span></div>
+          <div class="bar-col"><span class="bar-val">$8.9k</span><div class="bar" style="height:89%"></div><span class="bar-day">Sat</span></div>
+          <div class="bar-col"><span class="bar-val">$7.6k</span><div class="bar" style="height:76%"></div><span class="bar-day">Sun</span></div>
+        </div>
+      </div>
+
+      <div class="panel" id="orders">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-box"></i> Recent Orders</h3>
+          <a href="admin-orders.html">Manage orders <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Order</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th>Total</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="t-id">#PH-2318</td>
+                <td>Sarah Johnson</td>
+                <td>Aug 10, 2026</td>
+                <td class="t-order">$49.90</td>
+                <td><span class="badge shipped">Shipped</span></td>
+              </tr>
+              <tr>
+                <td class="t-id">#PH-2317</td>
+                <td>David Kim</td>
+                <td>Aug 10, 2026</td>
+                <td class="t-order">$112.40</td>
+                <td><span class="badge processing">Processing</span></td>
+              </tr>
+              <tr>
+                <td class="t-id">#PH-2316</td>
+                <td>Emily Watson</td>
+                <td>Aug 09, 2026</td>
+                <td class="t-order">$27.99</td>
+                <td><span class="badge pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td class="t-id">#PH-2315</td>
+                <td>Noah Patel</td>
+                <td>Aug 09, 2026</td>
+                <td class="t-order">$78.50</td>
+                <td><span class="badge cancelled">Cancelled</span></td>
+              </tr>
+              <tr>
+                <td class="t-id">#PH-2314</td>
+                <td>Olivia Martin</td>
+                <td>Aug 08, 2026</td>
+                <td class="t-order">$36.20</td>
+                <td><span class="badge delivered">Delivered</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel" id="products">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-star"></i> Top Selling Products</h3>
+          <a href="admin-products.html">View all products <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <ul class="mini-list">
+          <li>
+            <div class="thumb-icon ic-coral"><i class="fa-solid fa-robot"></i></div>
+            <div class="mini-meta">
+              <h5>Robot Buddy X1</h5>
+              <p>426 sold this month</p>
+              <div class="mini-progress"><span style="width:92%"></span></div>
+            </div>
+            <span class="mini-num">$25,400</span>
+          </li>
+          <li>
+            <div class="thumb-icon ic-grape"><i class="fa-solid fa-gamepad"></i></div>
+            <div class="mini-meta">
+              <h5>Galaxy Board Game</h5>
+              <p>308 sold this month</p>
+              <div class="mini-progress"><span style="width:74%"></span></div>
+            </div>
+            <span class="mini-num">$18,480</span>
+          </li>
+          <li>
+            <div class="thumb-icon ic-sun"><i class="fa-solid fa-cubes"></i></div>
+            <div class="mini-meta">
+              <h5>Rainbow Building Blocks</h5>
+              <p>251 sold this month</p>
+              <div class="mini-progress"><span style="width:61%"></span></div>
+            </div>
+            <span class="mini-num">$12,550</span>
+          </li>
+          <li>
+            <div class="thumb-icon ic-teal"><i class="fa-solid fa-palette"></i></div>
+            <div class="mini-meta">
+              <h5>Creative Art Master Kit</h5>
+              <p>189 sold this month</p>
+              <div class="mini-progress"><span style="width:45%"></span></div>
+            </div>
+            <span class="mini-num">$9,450</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="panel" id="customers">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-users"></i> Newest Customers</h3>
+          <a href="admin-customers.html">View all customers <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <ul class="mini-list">
+          <li>
+            <div class="thumb-icon avatar-ic ic-navy">SJ</div>
+            <div class="mini-meta">
+              <h5>Sarah Johnson</h5>
+              <p>sarah.j@playhub.store</p>
+            </div>
+            <span class="badge active">Active</span>
+          </li>
+          <li>
+            <div class="thumb-icon avatar-ic ic-teal">DK</div>
+            <div class="mini-meta">
+              <h5>David Kim</h5>
+              <p>david.k@playhub.store</p>
+            </div>
+            <span class="badge active">Active</span>
+          </li>
+          <li>
+            <div class="thumb-icon avatar-ic ic-sun">EW</div>
+            <div class="mini-meta">
+              <h5>Emily Watson</h5>
+              <p>emily.w@playhub.store</p>
+            </div>
+            <span class="badge pending">New</span>
+          </li>
+          <li>
+            <div class="thumb-icon avatar-ic ic-grape">NP</div>
+            <div class="mini-meta">
+              <h5>Noah Patel</h5>
+              <p>noah.p@playhub.store</p>
+            </div>
+            <span class="badge active">Active</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="panel" id="reports">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-bolt"></i> Quick Actions</h3>
+        </div>
+        <div class="quick-actions">
+          <a href="admin-products.html" class="qa-card"><i class="fa-solid fa-plus"></i><h5>Add Product</h5></a>
+          <a href="admin-orders.html" class="qa-card"><i class="fa-solid fa-truck-fast"></i><h5>Ship Orders</h5></a>
+          <a href="admin-reports.html" class="qa-card"><i class="fa-solid fa-file-export"></i><h5>Export Report</h5></a>
+          <a href="admin-settings.html" class="qa-card"><i class="fa-solid fa-tags"></i><h5>Manage Coupons</h5></a>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-gem"></i> Stackly Perks</h3>
+        </div>
+        <div class="stat-grid" style="margin-bottom:0">
+          <div class="stat-card">
+            <div class="stat-icon coral"><i class="fa-solid fa-truck-fast"></i></div>
+            <div class="stat-meta">
+              <h4>Free Delivery</h4>
+              <p>On all orders over $50</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon teal"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="stat-meta">
+              <h4>Safe Payments</h4>
+              <p>SSL encrypted checkout</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon sun"><i class="fa-solid fa-rotate-left"></i></div>
+            <div class="stat-meta">
+              <h4>30-Day Returns</h4>
+              <p>No-questions-asked returns</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-clock"></i> Store Hours &amp; Location</h3>
+        </div>
+        <div class="info-grid">
+          <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><h5>Our Store</h5><p>128 Play Lane, Toyville City</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-phone"></i><div><h5>Call Us</h5><p>+1 (555) 123-4567</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-envelope"></i><div><h5>Email</h5><p>hello@playhub.store</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-clock"></i><div><h5>Open Hours</h5><p>Mon&ndash;Sun &middot; 9:00 AM &ndash; 8:00 PM</p></div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-circle-question"></i> Need Help?</h3>
+        </div>
+        <p style="margin-bottom:14px;color:var(--muted)">Our friendly team is always ready to help with orders, returns and gift ideas.</p>
+        <div class="quick-actions" style="margin-bottom:0">
+          <a href="contact.html" class="qa-card"><i class="fa-solid fa-envelope"></i><h5>Contact Us</h5></a>
+          <a href="services.html" class="qa-card"><i class="fa-solid fa-hand-sparkles"></i><h5>Our Services</h5></a>
+          <a href="about.html" class="qa-card"><i class="fa-solid fa-circle-info"></i><h5>About Us</h5></a>
+          <a href="blog.html" class="qa-card"><i class="fa-solid fa-newspaper"></i><h5>News &amp; Blog</h5></a>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

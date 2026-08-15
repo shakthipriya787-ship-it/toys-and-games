@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Addresses | Stackly — Toys &amp; Games Store</title>
+  <meta name="description" content="Manage your Stackly delivery and billing addresses.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-body">
+
+  <!-- =========================================================
+       ADDRESSES
+  ========================================================= -->
+  <section class="dash-shell container">
+    <div class="dash-mobile-header">
+      <a href="index.html" class="logo"><img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470"></a>
+      <button class="hamburger dash-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <aside class="dash-sidebar">
+      <a href="index.html" class="logo dash-logo" aria-label="Stackly home">
+        <img src="images/stackly logo.webp" alt="Stackly" width="1163" height="470">
+      </a>
+      <div class="side-profile">
+        <div class="side-avatar avatar-ic"><i class="fa-solid fa-user"></i></div>
+        <h4 id="sideName">Sarah Johnson</h4>
+        <p id="sideEmail">sarah.j@playhub.store</p>
+        <span class="role-chip"><i class="fa-solid fa-user"></i> Member</span>
+      </div>
+      <nav class="dash-nav">
+        <a href="user-dashboard.html"><i class="fa-solid fa-gauge-high"></i> Dashboard</a>
+        <a href="my-orders.html"><i class="fa-solid fa-box"></i> My Orders</a>
+        <a href="wishlist.html"><i class="fa-solid fa-heart"></i> Wishlist</a>
+        <a href="rewards.html"><i class="fa-solid fa-gift"></i> Rewards</a>
+        <a href="addresses.html" class="active"><i class="fa-solid fa-location-dot"></i> Addresses</a>
+        <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <a href="login.html" class="side-logout"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </aside>
+
+    <main class="dash-main">
+      <div class="page-head">
+        <div>
+          <h2><i class="fa-solid fa-location-dot"></i> My Addresses</h2>
+          <p>Keep your delivery and billing addresses up to date.</p>
+        </div>
+        <a href="#" class="btn btn-coral"><i class="fa-solid fa-plus"></i> Add New Address</a>
+      </div>
+
+      <div class="addr-grid">
+        <div class="addr-card default">
+          <h5><i class="fa-solid fa-house"></i> Home <span class="addr-tag">Default</span></h5>
+          <p>
+            Sarah Johnson<br>
+            24 Fun Street, Toy City<br>
+            TC 10024, USA
+          </p>
+          <p><i class="fa-solid fa-phone" style="color:var(--coral);margin-right:6px"></i>+1 (800) 555-0123</p>
+          <div class="addr-actions">
+            <a href="404.html"><i class="fa-solid fa-pen"></i> Edit</a>
+            <a href="404.html" class="del"><i class="fa-solid fa-trash"></i> Remove</a>
+          </div>
+        </div>
+
+        <div class="addr-card">
+          <h5><i class="fa-solid fa-briefcase"></i> Work <span class="addr-tag">Office</span></h5>
+          <p>
+            PlayHub Head Office<br>
+            88 Toy Boulevard, Floor 4<br>
+            Toy City, TC 10088, USA
+          </p>
+          <p><i class="fa-solid fa-phone" style="color:var(--coral);margin-right:6px"></i>+1 (800) 555-0131</p>
+          <div class="addr-actions">
+            <a href="404.html"><i class="fa-solid fa-pen"></i> Edit</a>
+            <a href="404.html" class="del"><i class="fa-solid fa-trash"></i> Remove</a>
+          </div>
+        </div>
+
+        <div class="addr-card">
+          <h5><i class="fa-solid fa-gift"></i> Grandma's House <span class="addr-tag">Gift</span></h5>
+          <p>
+            Ruth Johnson<br>
+            7 Garden Lane, Sunnyvale<br>
+            SV 94086, USA
+          </p>
+          <p><i class="fa-solid fa-phone" style="color:var(--coral);margin-right:6px"></i>+1 (555) 240-8890</p>
+          <div class="addr-actions">
+            <a href="404.html"><i class="fa-solid fa-pen"></i> Edit</a>
+            <a href="404.html" class="del"><i class="fa-solid fa-trash"></i> Remove</a>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-gem"></i> Stackly Perks</h3>
+        </div>
+        <div class="stat-grid" style="margin-bottom:0">
+          <div class="stat-card">
+            <div class="stat-icon coral"><i class="fa-solid fa-truck-fast"></i></div>
+            <div class="stat-meta">
+              <h4>Free Delivery</h4>
+              <p>On all orders over $50</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon teal"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="stat-meta">
+              <h4>Safe Payments</h4>
+              <p>SSL encrypted checkout</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon sun"><i class="fa-solid fa-rotate-left"></i></div>
+            <div class="stat-meta">
+              <h4>30-Day Returns</h4>
+              <p>No-questions-asked returns</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-clock"></i> Store Hours &amp; Location</h3>
+        </div>
+        <div class="info-grid">
+          <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><h5>Our Store</h5><p>128 Play Lane, Toyville City</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-phone"></i><div><h5>Call Us</h5><p>+1 (555) 123-4567</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-envelope"></i><div><h5>Email</h5><p>hello@playhub.store</p></div></div>
+          <div class="info-item"><i class="fa-solid fa-clock"></i><div><h5>Open Hours</h5><p>Mon&ndash;Sun &middot; 9:00 AM &ndash; 8:00 PM</p></div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3><i class="fa-solid fa-circle-question"></i> Need Help?</h3>
+        </div>
+        <p style="margin-bottom:14px;color:var(--muted)">Our friendly team is always ready to help with orders, returns and gift ideas.</p>
+        <div class="quick-actions" style="margin-bottom:0">
+          <a href="contact.html" class="qa-card"><i class="fa-solid fa-envelope"></i><h5>Contact Us</h5></a>
+          <a href="services.html" class="qa-card"><i class="fa-solid fa-hand-sparkles"></i><h5>Our Services</h5></a>
+          <a href="about.html" class="qa-card"><i class="fa-solid fa-circle-info"></i><h5>About Us</h5></a>
+          <a href="blog.html" class="qa-card"><i class="fa-solid fa-newspaper"></i><h5>News &amp; Blog</h5></a>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
